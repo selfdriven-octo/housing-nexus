@@ -1,6 +1,6 @@
-/* housing.nexus style 1.0.0 — after dSociety. Tokens first; every colour below comes from them. */
+/* housing.nexus style 1.0.0, after dSociety. Tokens first; every colour below comes from them. */
 :root{
-  /* housing.nexus, after dSociety: a honeycomb hero, then six domain chapters of source cards, a coverage grid and the gaps */
+  /* a home page of editions, then each edition: a honeycomb hero, six domain chapters of source cards, a coverage grid and the gaps */
   --bg:#fffaf3;--surface:#ffffff;--line:#efe2d0;--line2:#dccdb8;
   --ink:#1d1528;--text:#3d3447;--muted:#6c6274;
   --s1:#f0c870;--s2:#e8732a;--s3:#c04068;--s4:#6858b0;--s5:#4a90b8;--s6:#8ab0c8;
@@ -70,6 +70,15 @@ button{font:inherit}
 @media (max-width:1000px){.prog-label{display:none}}
 .nav-cta{background:var(--btn);color:#fff;padding:9px 20px;border-radius:999px;font-family:var(--tech);font-size:11px;font-weight:700;letter-spacing:.5px;text-decoration:none;white-space:nowrap}
 @media (max-width:760px){.nav-cta{display:none}}
+.nav-links{display:flex;gap:clamp(14px,2.2vw,26px)}
+.nav-links a{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap}
+.nav-links a:hover{color:var(--ink)}
+@media (max-width:760px){.nav-links{display:none}}
+.brand.has-crumb{margin-right:0}
+.crumb{margin:0 auto 0 -8px;font-family:var(--tech);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap}
+.crumb::before{content:'/';margin-right:10px;color:var(--line2)}
+.crumb:hover{color:var(--ink)}
+@media (max-width:560px){.crumb{display:none}.brand.has-crumb{margin-right:auto}}
 @media (max-width:380px){.brand span{display:none}}
 
 /* Hero */
@@ -262,14 +271,47 @@ footer{text-align:center;padding:44px var(--gut) 80px;border-top:1px solid var(-
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .bloom .cell,.bloom .core,.bloom text,.bloom .ring,.bloom .halo{animation:none!important;transition:none}
-  .btn,.mxb span{transition:none}
+  .btn,.mxb span,.ed-dom .hx{transition:none}
 }
 
-/* Home stub and agent interface page, as on government.nexus */
-.stub{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;padding:var(--gut)}
-.stub .f-brand{font-size:18px}
-.stub .f-brand svg{width:34px;height:34px}
-.stub p{margin:10px auto 24px;max-width:36ch;color:var(--muted)}
+/* Home: editions, the six domains, what every edition does */
+.home-hero{padding-bottom:clamp(30px,6vh,64px)}
+.after .lede2{margin-top:14px}
+.eds{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:18px;margin-top:30px}
+.ed{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px;border-radius:26px;padding:clamp(24px,3.4vw,36px)}
+.ed .fan{width:min(64%,310px)}
+.ed > :not(.fan){position:relative}
+.ed-k{font-family:var(--mono);font-size:11px;letter-spacing:.03em;line-height:1.5;color:var(--muted)}
+.ed h3{font-family:var(--serif);font-weight:600;font-size:clamp(36px,4.6vw,54px);line-height:1.05;letter-spacing:-.02em}
+.ed h3 a{color:var(--ink);text-decoration:none}
+.ed h3 a:hover{color:var(--ci)}
+.ed-d{font-size:15.5px;line-height:1.6;max-width:44ch}
+.ed-dom{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:6px 0 2px;padding:16px 0 14px;border-block:1px dashed var(--line2)}
+.ed-dom a{display:grid;justify-items:center;gap:7px;padding:2px 0;border-radius:10px;text-decoration:none}
+.ed-dom .hx{display:grid;place-items:center;width:clamp(34px,9vw,46px);aspect-ratio:.866;-webkit-clip-path:var(--hex);clip-path:var(--hex);background:var(--c);color:var(--on);font:800 13px var(--tech);font-variant-numeric:tabular-nums;transition:transform .2s}
+.ed-dom a:hover .hx{transform:scale(1.1)}
+.ed-dom .lb{font-size:11px;font-weight:600;line-height:1.2;color:var(--ink)}
+.ed .actions{margin-top:auto;padding-top:12px}
+.ed-open{justify-content:center;border:1px dashed var(--line2)}
+.ed-open .open-hex{color:var(--i4);margin-bottom:4px}
+.ed-open h3{font-size:clamp(26px,3vw,34px)}
+.ed-open .ed-d{color:var(--muted)}
+.doms{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.dom{display:flex;gap:16px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px 20px;box-shadow:var(--shadow);scroll-margin-top:96px}
+.dom .ch-cell{width:46px;font-size:13px}
+.dom h3{font-size:17px}
+.dom .q{font-family:var(--serif);font-style:italic;font-size:16.5px;line-height:1.35;color:var(--ci);margin:3px 0 8px}
+.dom p{font-size:13.5px;line-height:1.6;color:var(--muted)}
+.dom-l{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:10px}
+.dom-l a{font-weight:600;color:var(--ci);text-decoration:none}
+.dom-l a:hover{text-decoration:underline}
+@media (max-width:900px){.doms{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.doms{grid-template-columns:1fr}}
+.home-close{text-align:center;padding:clamp(56px,8vw,104px) var(--gut) clamp(56px,8vw,96px);
+  background:radial-gradient(min(46vw,520px) 58% at 50% 50%,var(--glow),transparent 70%),radial-gradient(min(34vw,420px) 56% at 0 50%,rgba(232,115,42,.10),transparent 70%),radial-gradient(min(34vw,420px) 56% at 100% 50%,rgba(104,88,176,.13),transparent 70%)}
+.home-close .last{max-width:22ch}
+
+/* Agent interface page, as on government.nexus */
 .ag-hero{padding:calc(var(--nav-h) + 48px) var(--gut) clamp(40px,5vw,64px);background:radial-gradient(760px 460px at 80% 20%,var(--glow),transparent 70%),radial-gradient(620px 420px at 0% 100%,rgba(104,88,176,.12),transparent 70%)}
 .ag-hero .wrap,.ag-sec .wrap{max-width:1000px}
 .ag-hero h1{font-size:clamp(36px,5vw,64px)}

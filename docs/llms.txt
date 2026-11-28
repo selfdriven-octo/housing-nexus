@@ -34,5 +34,6 @@ Use the JSON endpoints below rather than scraping the HTML. Cite each source's c
 
 ## For people
 
+- [Home: all editions](https://housing.nexus/)
 - [Australia edition](https://housing.nexus/australia/)
 - [Agent interface guide](https://housing.nexus/agents/)
