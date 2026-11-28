@@ -1,0 +1,60 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "wa",
+    "name": "Western Australia"
+  },
+  "count": 2,
+  "sources": [
+    {
+      "id": "wa-urban-growth-monitor",
+      "name": "Urban Growth Monitor",
+      "custodian": "WA Department of Planning, Lands and Heritage",
+      "jurisdiction": "wa",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.wa.gov.au/government/document-collections/land-supply-analysis",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Tracks zoned urban land, subdivision, lot creation and infill rates for Perth, Peel and Greater Bunbury. Edition 17 was published in April 2026.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "Sub-region",
+      "formats": "PDF",
+      "licence": "Copyright WA Planning Commission",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-wa",
+      "name": "data.wa.gov.au",
+      "custodian": "WA Government",
+      "jurisdiction": "wa",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://catalogue.data.wa.gov.au",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include regional land supply assessments and urban land development outlooks.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

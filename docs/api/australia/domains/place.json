@@ -1,0 +1,432 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "place",
+    "title": "Place & platforms"
+  },
+  "count": 17,
+  "sources": [
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API and Data Explorer",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Machine-to-machine access to ABS statistics in SDMX, returned as XML, JSON or CSV, with a browser for the same data. A separate Indicator API for headline figures needs a key on request.",
+      "updates": "With each release",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataflow",
+      "formats": "SDMX-ML, JSON, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Not every table published as a spreadsheet is in the API."
+    },
+    {
+      "id": "abs-geo",
+      "name": "ABS geospatial web services",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://geo.abs.gov.au/arcgis/rest/services",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Statistical boundaries and Census tables as map services, including tenure by dwelling structure at SA2.",
+      "updates": "With each geography edition and Census",
+      "cadence": "less-often",
+      "geography": "ABS statistical areas and LGAs",
+      "formats": "ArcGIS REST",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "gnaf",
+      "name": "Geocoded National Address File (G-NAF)",
+      "custodian": "Geoscape Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.gov.au/data/dataset/geocoded-national-address-file-g-naf",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Every physical address in Australia with coordinates. The natural key for joining address-level housing data.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "Individual address",
+      "formats": "PSV",
+      "licence": "Open G-NAF licence (based on CC BY 4.0)",
+      "status": null,
+      "note": "The open licence restricts use for mail-outs."
+    },
+    {
+      "id": "data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "National catalogue that also harvests state and territory portals. Many of the state housing datasets in this register can be found through it.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "aihw-housing-data-dashboard",
+      "name": "Housing Data Dashboard",
+      "custodian": "Australian Institute of Health and Welfare",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.housingdata.gov.au",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "83 interactive tiles drawing on 36 national datasets, from approvals and lending to social housing and homelessness. Built with Treasury; each tile links back to its source.",
+      "updates": "As source data updates",
+      "cadence": "quarterly",
+      "geography": "Mostly state, LGA for approvals",
+      "formats": "Dashboard with export",
+      "licence": "CC BY",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "regional-data-hub-housing",
+      "name": "Regional Data Hub: housing data resources",
+      "custodian": "Department of Infrastructure, Transport, Regional Development, Communications and the Arts",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.regionaldatahub.gov.au/housing-data-resources",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Catalogue of datasets available for LGAs, SA2s, suburbs or postcodes, with a collection of housing resources.",
+      "updates": "Continuous",
+      "cadence": "less-often",
+      "geography": "LGA, SA2, suburb and postcode",
+      "formats": "Catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ahdap",
+      "name": "Australian Housing Data Analytics Platform",
+      "custodian": "UNSW City Futures Research Centre",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.ahdap.org/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Research platform with a searchable housing data catalogue, the National Housing Data Exchange, and scenario tools. Partners include the ABS, AIHW, AURIN and Housing Australia.",
+      "updates": "Continuous",
+      "cadence": "less-often",
+      "geography": "LGA, SA2 and others",
+      "formats": "Catalogue, analysis tools",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "digital-atlas",
+      "name": "Digital Atlas of Australia",
+      "custodian": "Geoscience Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://digital.atlas.gov.au",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "National platform for mapping and combining government location data, including ABS Census layers.",
+      "updates": "Continuous",
+      "cadence": "less-often",
+      "geography": "Varies by layer",
+      "formats": "Web maps, downloads",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "abs-data-by-region",
+      "name": "Data by Region",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://dbr.abs.gov.au",
+      "access": [
+        "Dashboard",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Profile of any region across population, income, building approvals and housing indicators.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "LGA and SA2",
+      "formats": "Web profiles, downloads",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "qld-housing-profiles",
+      "name": "Queensland Housing Profiles",
+      "custodian": "Queensland Government Statistician's Office",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://statistics.qgso.qld.gov.au/hpw/profiles",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Builds a housing profile for any Queensland community: residents, housing stock and market indicators.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "LGA, SA2 and state electorate",
+      "formats": "Generated profiles",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-nsw",
+      "name": "Data.NSW",
+      "custodian": "NSW Government",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.nsw.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include bond lodgements and refunds, land values and the planning APIs.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "datavic",
+      "name": "DataVic",
+      "custodian": "Victorian Government",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://discover.data.vic.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include the Urban Development Program spatial layers.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-qld",
+      "name": "Queensland Open Data Portal",
+      "custodian": "Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.data.qld.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include the social housing register, tenancies and the data Queensland supplies to the Report on Government Services.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-sa",
+      "name": "Data.SA",
+      "custodian": "South Australian Government",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.sa.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include the private rent report, housing stress counts and broadhectare land.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-wa",
+      "name": "data.wa.gov.au",
+      "custodian": "WA Government",
+      "jurisdiction": "wa",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://catalogue.data.wa.gov.au",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include regional land supply assessments and urban land development outlooks.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-nt",
+      "name": "NT Open Data Portal",
+      "custodian": "NT Government",
+      "jurisdiction": "nt",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.nt.gov.au",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Territory open data catalogue with a housing, property and land group.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-act",
+      "name": "ACT Open Data Portal",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.data.act.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "Socrata"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Territory open data catalogue.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Socrata catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

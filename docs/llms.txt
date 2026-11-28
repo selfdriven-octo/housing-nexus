@@ -1,0 +1,38 @@
+# housing.nexus
+
+> A Nexus for Intelligent Housing. An independent, read-only register of open housing data sources. First edition: Australia, 68 sources, compiled 2026-11-28.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Records with "status": "stale" or "ended" describe series that have lapsed. Records with "checked": null are unverified. Licences vary per dataset.
+
+## Machine interface
+
+- [API index](https://housing.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://housing.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All Australian sources](https://housing.nexus/api/australia/sources.json)
+- [Australian sources with an API](https://housing.nexus/api/australia/apis.json)
+
+## By jurisdiction
+
+- [National](https://housing.nexus/api/australia/jurisdictions/national.json)
+- [New South Wales](https://housing.nexus/api/australia/jurisdictions/nsw.json)
+- [Victoria](https://housing.nexus/api/australia/jurisdictions/vic.json)
+- [Queensland](https://housing.nexus/api/australia/jurisdictions/qld.json)
+- [Western Australia](https://housing.nexus/api/australia/jurisdictions/wa.json)
+- [South Australia](https://housing.nexus/api/australia/jurisdictions/sa.json)
+- [Tasmania](https://housing.nexus/api/australia/jurisdictions/tas.json)
+- [Australian Capital Territory](https://housing.nexus/api/australia/jurisdictions/act.json)
+- [Northern Territory](https://housing.nexus/api/australia/jurisdictions/nt.json)
+
+## By domain
+
+- [Supply & pipeline](https://housing.nexus/api/australia/domains/supply.json): Approvals are the earliest signal. Commencements and completions confirm what gets built. Land supply and planning pipelines sit upstream of all three.
+- [Prices & rents](https://housing.nexus/api/australia/domains/market.json): Official price data is thin nationally and uneven by state. Rents are better served, because every bond lodged leaves an administrative record.
+- [Finance & ownership](https://housing.nexus/api/australia/domains/finance.json): Loan commitments, mortgage rates and bank exposures, plus the tax and foreign-ownership records that show who holds rental property. All of it is national.
+- [Social housing & homelessness](https://housing.nexus/api/australia/domains/need.json): Social housing stock, waiting lists, rent assistance and homelessness services. The national collections are mostly annual. Several states now publish their waiting lists monthly or quarterly.
+- [Households & stock](https://housing.nexus/api/australia/domains/households.json): Tenure, housing costs, dwelling counts and quality. This is the thinnest domain. Two official series have lapsed and most of the rest waits on a Census held every five years.
+- [Place & platforms](https://housing.nexus/api/australia/domains/place.json): Addresses, boundaries, APIs and catalogues. Most carry no housing measures of their own. They are how the other five domains connect to a place and to each other.
+
+## For people
+
+- [Australia edition](https://housing.nexus/australia/)
+- [Agent interface guide](https://housing.nexus/agents/)

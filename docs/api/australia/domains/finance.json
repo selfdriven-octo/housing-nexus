@@ -1,0 +1,129 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "finance",
+    "title": "Finance & ownership"
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "abs-lending-indicators",
+      "name": "Lending Indicators",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "finance",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/lending-indicators/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "New loan commitments for housing by owner-occupiers, investors and first home buyers: number, value and average loan size.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "State and territory",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Monthly until September 2024, quarterly since the December quarter 2024."
+    },
+    {
+      "id": "rba-tables",
+      "name": "Statistical tables: housing lending and household finances",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "finance",
+      "url": "https://www.rba.gov.au/statistics/tables/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Housing lending rates on new and outstanding loans (F6), indicator rates (F5), lending and credit aggregates (D2) and household finance ratios (E2).",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "geography": "National",
+      "formats": "XLSX, CSV",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "apra-property-exposures",
+      "name": "Quarterly ADI property exposures",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "finance",
+      "url": "https://www.apra.gov.au/quarterly-authorised-deposit-taking-institution-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Banks' residential mortgage books and new lending, including owner-occupier and investor shares and lending at high debt-to-income ratios.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "National (industry aggregate)",
+      "formats": "XLSX",
+      "licence": "CC BY",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ato-taxstats-rental",
+      "name": "Taxation statistics: rental property",
+      "custodian": "Australian Taxation Office",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "finance",
+      "url": "https://www.ato.gov.au/about-ato/research-and-statistics/in-detail/taxation-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Individuals with an interest in a rental property, their rental income and deductions, and whether they made a net rental profit or loss. The latest edition covers 2023–24.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "National and state",
+      "formats": "XLSX",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ato-foreign-ownership-residential",
+      "name": "Register of Foreign Ownership: residential land",
+      "custodian": "Australian Taxation Office",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "finance",
+      "url": "https://data.gov.au/data/dataset/00e08863-57e7-431a-b5b7-202f8ddd3112",
+      "access": [
+        "Download",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Aggregated registrations of residential land held by foreign persons, as at 30 June each year.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "National and state",
+      "formats": "XLSX",
+      "licence": "Per dataset",
+      "status": null,
+      "note": "Built from registrations since July 2016. It is not a full stocktake of foreign ownership."
+    }
+  ]
+}

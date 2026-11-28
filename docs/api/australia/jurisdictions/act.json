@@ -1,0 +1,86 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "act",
+    "name": "Australian Capital Territory"
+  },
+  "count": 3,
+  "sources": [
+    {
+      "id": "act-land-release-program",
+      "name": "Housing Supply and Land Release Program",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.planning.act.gov.au/professionals/land-release-sales/land-release",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Five-year schedule of government land releases with planned dwelling numbers, published with each Territory Budget.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "Suburb and site",
+      "formats": "PDF",
+      "licence": "Copyright ACT Government",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "act-public-housing-waitlist",
+      "name": "Waiting lists for public housing",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "need",
+      "url": "https://www.act.gov.au/housing-planning-and-property/public-housing/waiting-lists-for-public-housing",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Approved applications and average waiting days for the priority, high needs and standard lists, and for transfers.",
+      "updates": "Periodic",
+      "cadence": "less-often",
+      "geography": "ACT",
+      "formats": "Web table",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-act",
+      "name": "ACT Open Data Portal",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.data.act.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "Socrata"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Territory open data catalogue.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Socrata catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

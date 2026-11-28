@@ -1,0 +1,117 @@
+{
+  "name": "housing.nexus",
+  "tagline": "A Nexus for Intelligent Housing",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "description": "Read-only JSON index of open housing data sources. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "australia",
+      "name": "Australia",
+      "count": 68,
+      "page": "https://housing.nexus/australia/",
+      "sources": "https://housing.nexus/api/australia/sources.json",
+      "apis": "https://housing.nexus/api/australia/apis.json",
+      "jurisdictions": [
+        {
+          "id": "national",
+          "name": "National",
+          "url": "https://housing.nexus/api/australia/jurisdictions/national.json"
+        },
+        {
+          "id": "nsw",
+          "name": "New South Wales",
+          "url": "https://housing.nexus/api/australia/jurisdictions/nsw.json"
+        },
+        {
+          "id": "vic",
+          "name": "Victoria",
+          "url": "https://housing.nexus/api/australia/jurisdictions/vic.json"
+        },
+        {
+          "id": "qld",
+          "name": "Queensland",
+          "url": "https://housing.nexus/api/australia/jurisdictions/qld.json"
+        },
+        {
+          "id": "wa",
+          "name": "Western Australia",
+          "url": "https://housing.nexus/api/australia/jurisdictions/wa.json"
+        },
+        {
+          "id": "sa",
+          "name": "South Australia",
+          "url": "https://housing.nexus/api/australia/jurisdictions/sa.json"
+        },
+        {
+          "id": "tas",
+          "name": "Tasmania",
+          "url": "https://housing.nexus/api/australia/jurisdictions/tas.json"
+        },
+        {
+          "id": "act",
+          "name": "Australian Capital Territory",
+          "url": "https://housing.nexus/api/australia/jurisdictions/act.json"
+        },
+        {
+          "id": "nt",
+          "name": "Northern Territory",
+          "url": "https://housing.nexus/api/australia/jurisdictions/nt.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "supply",
+          "name": "Supply & pipeline",
+          "url": "https://housing.nexus/api/australia/domains/supply.json"
+        },
+        {
+          "id": "market",
+          "name": "Prices & rents",
+          "url": "https://housing.nexus/api/australia/domains/market.json"
+        },
+        {
+          "id": "finance",
+          "name": "Finance & ownership",
+          "url": "https://housing.nexus/api/australia/domains/finance.json"
+        },
+        {
+          "id": "need",
+          "name": "Social housing & homelessness",
+          "url": "https://housing.nexus/api/australia/domains/need.json"
+        },
+        {
+          "id": "households",
+          "name": "Households & stock",
+          "url": "https://housing.nexus/api/australia/domains/households.json"
+        },
+        {
+          "id": "place",
+          "name": "Place & platforms",
+          "url": "https://housing.nexus/api/australia/domains/place.json"
+        }
+      ]
+    }
+  ],
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "national|nsw|vic|qld|wa|sa|tas|act|nt",
+    "located_in": "always null in this edition; kept so records match government.nexus",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "Portal|API|Download|Dashboard|Report|Registered",
+    "standards": "e.g. SDMX, CKAN, Socrata",
+    "key_required": "true if a key or registration is needed, false if not, null where the publisher does not say",
+    "checked": "ISO date the source was last confirmed against the publisher, null if unchecked",
+    "description": "one-line summary",
+    "updates": "how often the publisher updates it, in words",
+    "cadence": "monthly-or-faster|quarterly|annual|less-often",
+    "geography": "finest geography offered",
+    "formats": "file formats or interface",
+    "licence": "licence as the publisher states it, or a pointer to its terms",
+    "status": "null if current, else stale|ended|not-open",
+    "note": "a caveat worth knowing, or null"
+  }
+}

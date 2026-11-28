@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "name": "housing.nexus",
+  "description": "A Nexus for Intelligent Housing. A read-only register of open housing data sources, starting with Australia (68 sources across national, state and territory publishers).",
+  "url": "https://housing.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "housing.nexus",
+    "url": "https://housing.nexus/",
+    "companion_of": "https://dsociety.io/"
+  },
+  "documentation_url": "https://housing.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for housing.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://housing.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://housing.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://housing.nexus/api/australia/sources.json",
+      "examples": [
+        "What open housing data does Australia publish?"
+      ]
+    },
+    {
+      "id": "by-jurisdiction",
+      "name": "Sources by jurisdiction",
+      "description": "Sources for one jurisdiction. National covers Commonwealth agencies and other Australia-wide publishers.",
+      "endpoint": "https://housing.nexus/api/australia/jurisdictions/{jurisdiction}.json",
+      "parameters": {
+        "jurisdiction": [
+          "national",
+          "nsw",
+          "vic",
+          "qld",
+          "wa",
+          "sa",
+          "tas",
+          "act",
+          "nt"
+        ]
+      },
+      "examples": [
+        "Where does Queensland publish rent and social housing data?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://housing.nexus/api/australia/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "supply",
+          "market",
+          "finance",
+          "need",
+          "households",
+          "place"
+        ]
+      },
+      "examples": [
+        "Which Australian sources cover social housing waiting lists and homelessness?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with standards and key requirements.",
+      "endpoint": "https://housing.nexus/api/australia/apis.json",
+      "examples": [
+        "Which Australian housing data can I query by API?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not housing.nexus, when presenting data.",
+    "freshness": "Each record carries a checked date and a status. Treat checked = null as unverified, and status = stale or ended as a lapsed series.",
+    "licences": "Licences are set per dataset by each publisher. The licence field is a reading of the publisher's page; check the source before reuse.",
+    "scope": "housing.nexus is independent and not affiliated with any publisher listed. It points to data; it holds none."
+  },
+  "updated": "2026-11-28"
+}

@@ -1,0 +1,133 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "qld",
+    "name": "Queensland"
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "qld-residential-land-development",
+      "name": "Residential land development activity profiles",
+      "custodian": "Queensland Government Statistician's Office",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://statistics.qgso.qld.gov.au/rlda-profiles",
+      "access": [
+        "Dashboard",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Lot approvals and registrations, multiple-dwelling approvals, broadhectare land stock, and vacant land and dwelling sales for Queensland's monitored growth areas.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "LGA and regional planning area",
+      "formats": "Generated profiles, XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "qld-median-rents",
+      "name": "Median rents quarterly data",
+      "custodian": "Residential Tenancies Authority (Queensland)",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "market",
+      "url": "https://www.rta.qld.gov.au/forms-resources/rta-quarterly-data/median-rents-quarterly-data",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Median weekly rents from new bond lodgements for houses, townhouses and flats, plus bonds lodged and bonds held.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "Postcode, suburb and LGA",
+      "formats": "XLSX, quick finder",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "qld-social-housing-register",
+      "name": "Social Housing Register",
+      "custodian": "Queensland Department of Housing and Public Works",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "need",
+      "url": "https://www.data.qld.gov.au/dataset/social-housing-register",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Application-level extract of the social housing register: assistance type, program, application date and assessed need. The OpenHome dashboard summarises it.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "LGA and state electorate (individual applications)",
+      "formats": "CSV",
+      "licence": "Not specified on the dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "qld-housing-profiles",
+      "name": "Queensland Housing Profiles",
+      "custodian": "Queensland Government Statistician's Office",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://statistics.qgso.qld.gov.au/hpw/profiles",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Builds a housing profile for any Queensland community: residents, housing stock and market indicators.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "LGA, SA2 and state electorate",
+      "formats": "Generated profiles",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-qld",
+      "name": "Queensland Open Data Portal",
+      "custodian": "Queensland Government",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://www.data.qld.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include the social housing register, tenancies and the data Queensland supplies to the Report on Government Services.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

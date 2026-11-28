@@ -1,0 +1,111 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "sa",
+    "name": "South Australia"
+  },
+  "count": 4,
+  "sources": [
+    {
+      "id": "sa-land-supply",
+      "name": "Land supply reports and dashboard",
+      "custodian": "PlanSA",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://plan.sa.gov.au/state_snapshot/land_supply/greenfield-land-supply",
+      "access": [
+        "Dashboard",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Greenfield and infill land supply and development activity across the Greater Adelaide Planning Region, as reports and an interactive dashboard.",
+      "updates": "Periodic",
+      "cadence": "less-often",
+      "geography": "Greater Adelaide sub-regions",
+      "formats": "Dashboard, PDF",
+      "licence": "All rights reserved (reports)",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "sa-private-rent-report",
+      "name": "Private Rent Report",
+      "custodian": "South Australian Housing Trust",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "market",
+      "url": "https://data.sa.gov.au/data/dataset/private-rent-report",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Median private rents by dwelling type and bedrooms, from bonds lodged with Consumer and Business Services. The series starts in 2012.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "Suburb, postcode and LGA",
+      "formats": "XLSX",
+      "licence": "CC BY",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "sa-housing-trust-datasets",
+      "name": "SA Housing Trust open datasets",
+      "custodian": "South Australian Housing Trust",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "need",
+      "url": "https://data.sa.gov.au/data/organization/b4200a1d-fdcd-4a7e-befa-f5c44e7991ad",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "The Trust's datasets on Data.SA, including counts of households in housing stress by income band.",
+      "updates": "Varies by dataset",
+      "cadence": "less-often",
+      "geography": "Varies by dataset",
+      "formats": "XLSX, CSV",
+      "licence": "CC BY",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-sa",
+      "name": "Data.SA",
+      "custodian": "South Australian Government",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.sa.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include the private rent report, housing stress counts and broadhectare land.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

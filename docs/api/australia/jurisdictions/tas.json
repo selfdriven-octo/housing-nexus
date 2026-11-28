@@ -1,0 +1,60 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "tas",
+    "name": "Tasmania"
+  },
+  "count": 2,
+  "sources": [
+    {
+      "id": "tas-rental-bond-data",
+      "name": "Rental Bond and Rental Data",
+      "custodian": "Tasmanian Government",
+      "jurisdiction": "tas",
+      "located_in": null,
+      "domain": "market",
+      "url": "https://www.data.gov.au/data/dataset/rental-bond-and-rental-data-july-2024-to-june-2025",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Record-level bond data: suburb, weekly rent, bond amount, dwelling type, bedrooms and length of tenancy.",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "geography": "Suburb (individual bonds)",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Published on data.gov.au as a new dataset each financial year, so the link changes yearly."
+    },
+    {
+      "id": "tas-housing-dashboard",
+      "name": "Housing Dashboard",
+      "custodian": "Homes Tasmania",
+      "jurisdiction": "tas",
+      "located_in": null,
+      "domain": "need",
+      "url": "https://www.homestasmania.com.au",
+      "access": [
+        "Dashboard",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Monthly progress against the target of 10,000 social and affordable homes by 2032: homes completed, under construction and in the delivery pipeline.",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "geography": "Tasmania",
+      "formats": "Web dashboard, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    }
+  ]
+}

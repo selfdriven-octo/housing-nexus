@@ -1,0 +1,134 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "vic",
+    "name": "Victoria"
+  },
+  "count": 5,
+  "sources": [
+    {
+      "id": "vic-urban-development-program",
+      "name": "Urban Development Program",
+      "custodian": "Victorian Department of Transport and Planning",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.planning.vic.gov.au/guides-and-resources/data-and-insights/urban-development-program",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Yearly stocktake of greenfield residential land and major redevelopment sites of ten or more dwellings across Melbourne and regional centres, with lot yields and expected timing.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "Site and land parcel",
+      "formats": "Spatial files, online map",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-rental-report",
+      "name": "Rental Report",
+      "custodian": "Homes Victoria",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "market",
+      "url": "https://www.dffh.vic.gov.au/publications/rental-report",
+      "access": [
+        "Download",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Median rents for new lettings, rent indices, active bonds, turnover and affordable lettings, drawn from Residential Tenancies Bond Authority records.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "Suburb or town, and LGA",
+      "formats": "XLSX, DOCX",
+      "licence": "CC BY",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-property-sales-report",
+      "name": "Victorian Property Sales Report",
+      "custodian": "Valuer-General Victoria",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "market",
+      "url": "https://www.land.vic.gov.au/valuations/resources-and-reports/property-sales-statistics",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Median sale prices for houses, units and vacant land over the past 15 months, from notices of acquisition. A yearly Guide to Property Values adds ten-year suburb medians.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "Suburb",
+      "formats": "PDF tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Figures are preliminary and appear about six months after the quarter ends."
+    },
+    {
+      "id": "vic-housing-register",
+      "name": "Applications on the Victorian Housing Register",
+      "custodian": "Homes Victoria",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "need",
+      "url": "https://www.homes.vic.gov.au/applications-victorian-housing-register-vhr",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Applications for public and community housing, split into priority access and register of interest, plus transfer applications.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "Victoria and local areas",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "datavic",
+      "name": "DataVic",
+      "custodian": "Victorian Government",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://discover.data.vic.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "State open data catalogue. Housing entries include the Urban Development Program spatial layers.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "nt",
+    "name": "Northern Territory"
+  },
+  "count": 3,
+  "sources": [
+    {
+      "id": "nt-economy-housing",
+      "name": "Housing: Northern Territory Economy",
+      "custodian": "NT Department of Treasury and Finance",
+      "jurisdiction": "nt",
+      "located_in": null,
+      "domain": "market",
+      "url": "https://nteconomy.nt.gov.au/housing",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Property prices and rents by NT region, affordability, finance commitments, and building activity and approvals.",
+      "updates": "Periodic",
+      "cadence": "less-often",
+      "geography": "NT regions",
+      "formats": "Web pages, key-fact downloads",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Prices and rents come from the Real Estate Institute of the Northern Territory, so the underlying series are not government data."
+    },
+    {
+      "id": "nt-social-housing-wait-times",
+      "name": "Social housing wait times",
+      "custodian": "NT Department of Housing, Local Government and Community Development",
+      "jurisdiction": "nt",
+      "located_in": null,
+      "domain": "need",
+      "url": "https://nt.gov.au/property/public-housing/apply-for-public-housing/waiting-list",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Estimated wait in years by region and bedroom count, for general and priority applicants.",
+      "updates": "Twice a year",
+      "cadence": "annual",
+      "geography": "NT region",
+      "formats": "Web table, older CSV files",
+      "licence": "CC BY on portal datasets",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "data-nt",
+      "name": "NT Open Data Portal",
+      "custodian": "NT Government",
+      "jurisdiction": "nt",
+      "located_in": null,
+      "domain": "place",
+      "url": "https://data.nt.gov.au",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Territory open data catalogue with a housing, property and land group.",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "geography": "Varies by dataset",
+      "formats": "Catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "supply",
+    "title": "Supply & pipeline"
+  },
+  "count": 10,
+  "sources": [
+    {
+      "id": "abs-building-approvals",
+      "name": "Building Approvals, Australia",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-approvals-australia/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Dwelling units and value of building work approved, by building type and sector. The earliest official signal of new supply.",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "geography": "SA2 and LGA",
+      "formats": "XLSX, CSV, SDMX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "abs-building-activity",
+      "name": "Building Activity, Australia",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Dwellings commenced, completed, under construction and in the pipeline, plus the value of building work done.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "State and territory",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nhsac-state-of-housing-system",
+      "name": "State of the Housing System and Quarterly Reports",
+      "custodian": "National Housing Supply and Affordability Council",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://nhsac.gov.au/reports-and-submissions/state-housing-system-2026",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Annual assessment of housing demand, supply and affordability with forecasts for the Housing Accord period, and quarterly tracking against the target of 1.2 million new homes.",
+      "updates": "Annual, with quarterly reports",
+      "cadence": "quarterly",
+      "geography": "State and territory",
+      "formats": "PDF, DOCX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nsw-online-da-api",
+      "name": "Online DA Data API",
+      "custodian": "NSW Department of Planning, Housing and Infrastructure",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.planningportal.nsw.gov.au/opendata/dataset/online-da-data-api",
+      "access": [
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-28",
+      "description": "Feed of development applications lodged through the NSW Planning Portal since January 2019. Companion APIs cover complying development and post-consent certificates.",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "geography": "Individual application",
+      "formats": "JSON API",
+      "licence": "CC BY",
+      "status": null,
+      "note": "Councils were only required to use the portal from 1 July 2021, so earlier records are incomplete. The dataset page does not say whether a key is needed."
+    },
+    {
+      "id": "nsw-housing-evidence-centre",
+      "name": "Housing Evidence Centre data and tools",
+      "custodian": "NSW Department of Planning, Housing and Infrastructure",
+      "jurisdiction": "nsw",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.planningportal.nsw.gov.au/housing-evidence-centre-data-and-tools",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Planning Portal collection of housing datasets and tools, including the Sydney housing supply forecast and rent and sales figures by LGA.",
+      "updates": "Varies by dataset",
+      "cadence": "less-often",
+      "geography": "LGA",
+      "formats": "Web tables, downloads",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "vic-urban-development-program",
+      "name": "Urban Development Program",
+      "custodian": "Victorian Department of Transport and Planning",
+      "jurisdiction": "vic",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.planning.vic.gov.au/guides-and-resources/data-and-insights/urban-development-program",
+      "access": [
+        "Download",
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Yearly stocktake of greenfield residential land and major redevelopment sites of ten or more dwellings across Melbourne and regional centres, with lot yields and expected timing.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "Site and land parcel",
+      "formats": "Spatial files, online map",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "qld-residential-land-development",
+      "name": "Residential land development activity profiles",
+      "custodian": "Queensland Government Statistician's Office",
+      "jurisdiction": "qld",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://statistics.qgso.qld.gov.au/rlda-profiles",
+      "access": [
+        "Dashboard",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Lot approvals and registrations, multiple-dwelling approvals, broadhectare land stock, and vacant land and dwelling sales for Queensland's monitored growth areas.",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "geography": "LGA and regional planning area",
+      "formats": "Generated profiles, XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "sa-land-supply",
+      "name": "Land supply reports and dashboard",
+      "custodian": "PlanSA",
+      "jurisdiction": "sa",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://plan.sa.gov.au/state_snapshot/land_supply/greenfield-land-supply",
+      "access": [
+        "Dashboard",
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Greenfield and infill land supply and development activity across the Greater Adelaide Planning Region, as reports and an interactive dashboard.",
+      "updates": "Periodic",
+      "cadence": "less-often",
+      "geography": "Greater Adelaide sub-regions",
+      "formats": "Dashboard, PDF",
+      "licence": "All rights reserved (reports)",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "wa-urban-growth-monitor",
+      "name": "Urban Growth Monitor",
+      "custodian": "WA Department of Planning, Lands and Heritage",
+      "jurisdiction": "wa",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.wa.gov.au/government/document-collections/land-supply-analysis",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Tracks zoned urban land, subdivision, lot creation and infill rates for Perth, Peel and Greater Bunbury. Edition 17 was published in April 2026.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "Sub-region",
+      "formats": "PDF",
+      "licence": "Copyright WA Planning Commission",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "act-land-release-program",
+      "name": "Housing Supply and Land Release Program",
+      "custodian": "ACT Government",
+      "jurisdiction": "act",
+      "located_in": null,
+      "domain": "supply",
+      "url": "https://www.planning.act.gov.au/professionals/land-release-sales/land-release",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Five-year schedule of government land releases with planned dwelling numbers, published with each Territory Budget.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "Suburb and site",
+      "formats": "PDF",
+      "licence": "Copyright ACT Government",
+      "status": null,
+      "note": null
+    }
+  ]
+}

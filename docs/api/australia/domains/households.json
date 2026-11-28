@@ -1,0 +1,152 @@
+{
+  "name": "housing.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "households",
+    "title": "Households & stock"
+  },
+  "count": 6,
+  "sources": [
+    {
+      "id": "abs-census",
+      "name": "Census of Population and Housing",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "households",
+      "url": "https://www.abs.gov.au/census/find-census-data",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Tenure, landlord type, dwelling structure, bedrooms, rent and mortgage payments for every area in the country, through QuickStats, DataPacks, GeoPackages and TableBuilder.",
+      "updates": "Every five years",
+      "cadence": "less-often",
+      "geography": "SA1, with Mesh Block counts",
+      "formats": "CSV, GeoPackage, web services",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Current data is from 2021. The 2026 Census was held on 11 August 2026 and first results are due in June 2027."
+    },
+    {
+      "id": "abs-housing-occupancy-costs",
+      "name": "Housing Occupancy and Costs",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "households",
+      "url": "https://www.abs.gov.au/statistics/people/housing/housing-occupancy-and-costs/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Housing costs, costs as a share of income, tenure and housing utilisation from the Survey of Income and Housing.",
+      "updates": "Irregular",
+      "cadence": "less-often",
+      "geography": "State, capital city and rest of state",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": "stale",
+      "note": "The latest data is for 2019–20. The ABS will not release outputs from the 2023–24 survey."
+    },
+    {
+      "id": "abs-estimated-dwelling-stock",
+      "name": "Estimated dwelling stock",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "households",
+      "url": "https://www.abs.gov.au/statistics/industry/building-and-construction/estimated-dwelling-stock/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Quarterly dwelling stock with additions and removals, by houses, townhouses and apartments.",
+      "updates": "Ended",
+      "cadence": "less-often",
+      "geography": "SA2",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": "ended",
+      "note": "Covers June 2016 to June 2022 only. Development funding ended and no further releases are scheduled."
+    },
+    {
+      "id": "csiro-housing-data",
+      "name": "Australian Housing Data portal",
+      "custodian": "CSIRO",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "households",
+      "url": "https://ahd.csiro.au",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-28",
+      "description": "Energy ratings, floor areas, construction materials and appliances for new homes, drawn from NatHERS certificates. About 130,000 certificates are added each year.",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "geography": "Postcode",
+      "formats": "Dashboards",
+      "licence": "View only",
+      "status": "not-open",
+      "note": "Dashboards can be saved as images, but the underlying data cannot be downloaded."
+    },
+    {
+      "id": "hilda",
+      "name": "HILDA Survey",
+      "custodian": "Melbourne Institute",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "households",
+      "url": "https://melbourneinstitute.unimelb.edu.au/hilda",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Household panel followed every year since 2001, covering tenure, housing costs, moves and wealth.",
+      "updates": "Annual",
+      "cadence": "annual",
+      "geography": "Individual households",
+      "formats": "Unit record files",
+      "licence": "Registered access",
+      "status": "not-open",
+      "note": null
+    },
+    {
+      "id": "housing-conditions-dataset",
+      "name": "Australian Housing Conditions Dataset",
+      "custodian": "University of Adelaide and partners",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "households",
+      "url": "https://www.nature.com/articles/s41597-023-02739-2",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-28",
+      "description": "Survey of housing quality and conditions, built to fill the gap left since the last Australian Housing Survey in 1999. The link is to the paper describing it.",
+      "updates": "Occasional",
+      "cadence": "less-often",
+      "geography": "Individual households",
+      "formats": "Unit record files",
+      "licence": "Registered access through the Australian Data Archive",
+      "status": "not-open",
+      "note": null
+    }
+  ]
+}
